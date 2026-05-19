@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>FORMA COLOR S.A. | Diseño e Impresión Profesional</title>
+<meta name="description" content="Papelería corporativa, impresión gran y pequeño formato, rotulación corporativa y soluciones ecológicas en Costa Rica."/>
+<meta name="theme-color" content="#060815"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#040610;--card:#080f1e;--card2:#0c1628;
+  --line:rgba(255,255,255,.07);--white:#fff;
+  --muted:#a8b8d8;--muted2:#6e7f9e;
+  --cyan:#1ec8ff;--blue:#2d6fff;--pink:#ff2886;
+  --yellow:#ffd02b;--green:#7dd94a;
+  --shadow:0 18px 60px rgba(0,0,0,.4);--max:1300px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#040610;color:var(--white);font-family:"DM Sans",system-ui,sans-serif;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(var(--max),calc(100% - 32px));margin:auto}
+
+.topbar{background:linear-gradient(90deg,rgba(30,200,255,.12),rgba(255,40,134,.08),rgba(255,208,43,.08));border-bottom:1px solid var(--line);font-size:.88rem;font-weight:600}
+.topbar-inner{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;flex-wrap:wrap}
+.tb-left,.tb-right{display:flex;gap:16px;align-items:center;flex-wrap:wrap;color:#d0e4ff}
+.tb-chip{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+
+header{position:sticky;top:0;z-index:80;backdrop-filter:blur(20px);background:rgba(4,6,16,.78);border-bottom:1px solid rgba(255,255,255,.05)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:52px;height:52px;border-radius:16px;flex-shrink:0;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 8px 24px rgba(30,200,255,.18);background:linear-gradient(135deg,#1ec8ff,#2d6fff,#ff2886)}
+.logo-icon img{width:100%;height:100%;object-fit:cover}
+.logo-name{font-family:"Montserrat",sans-serif;font-size:1.22rem;font-weight:900;line-height:1}
+.logo-name em{color:var(--cyan);font-style:normal}
+.logo-sub{font-size:.72rem;text-transform:uppercase;letter-spacing:.24em;color:var(--muted2);margin-top:6px;display:block}
+.nav-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav-links a{color:#cddaff;font-weight:600;font-size:.93rem;transition:color .2s}
+.nav-links a:hover{color:var(--cyan)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:12px;background:linear-gradient(90deg,var(--cyan),var(--blue));color:#03111f;font-weight:800;font-size:.9rem;box-shadow:0 8px 24px rgba(30,200,255,.22);transition:transform .2s}
+.nav-cta:hover{transform:translateY(-2px)}
+
+.hero{padding:64px 0 44px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 70% 40%,rgba(30,200,255,.06),transparent),radial-gradient(ellipse 55% 40% at 20% 60%,rgba(255,40,134,.05),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(30,200,255,.07);border:1px solid rgba(30,200,255,.18);color:#b8eeff;font-weight:700;font-size:.85rem;margin-bottom:20px}
+.hero h1{font-family:"Montserrat",sans-serif;font-size:clamp(2.4rem,4.5vw,4.4rem);line-height:.96;letter-spacing:-.04em}
+.hero h1 span{display:block}
+.c-cyan{color:var(--cyan)}.c-pink{color:var(--pink)}.c-yellow{color:var(--yellow)}
+.hero-desc{color:var(--muted);font-size:1.05rem;line-height:1.8;max-width:56ch;margin:20px 0 28px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:14px;font-weight:800;font-size:.95rem;border:1px solid transparent;transition:all .22s}
+.btn-primary{background:linear-gradient(90deg,var(--cyan),var(--blue));color:#03111f;box-shadow:0 12px 30px rgba(30,200,255,.18)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(30,200,255,.28)}
+.btn-ghost{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1);color:var(--white)}
+.btn-ghost:hover{border-color:rgba(30,200,255,.3);color:var(--cyan)}
+.hero-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.h-chip{padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.h-chip strong{display:block;font-size:.95rem;margin-bottom:4px}
+.h-chip span{color:var(--muted2);font-size:.88rem;line-height:1.5}
+
+.hero-visual{position:relative;height:540px}
+.hv-main{position:absolute;inset:20px 0 0 60px;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.1);box-shadow:var(--shadow);z-index:3}
+.hv-main img{width:100%;height:100%;object-fit:cover}
+.hv-sm{position:absolute;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.1);box-shadow:var(--shadow)}
+.hv-sm img{width:100%;height:100%;object-fit:cover}
+.hv-tl{width:210px;height:170px;top:0;left:0;transform:rotate(-5deg);z-index:4}
+.hv-br{width:230px;height:180px;bottom:-10px;right:0;transform:rotate(5deg);z-index:2}
+.hv-badge{position:absolute;z-index:6;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:16px;background:rgba(4,8,22,.88);border:1px solid rgba(30,200,255,.15);box-shadow:var(--shadow);font-weight:700;color:#dff2ff}
+.hv-badge small{display:block;color:var(--muted2);font-weight:500;font-size:.82rem;margin-top:2px}
+.hv-b1{left:20px;bottom:44px}.hv-b2{right:20px;top:30px}
+
+section{padding:36px 0}
+.sk{color:var(--cyan);text-transform:uppercase;font-weight:800;letter-spacing:.2em;font-size:.76rem;display:block;margin-bottom:10px}
+.sk.green{color:var(--green)}.sk.yellow{color:var(--yellow)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px;flex-wrap:wrap}
+.st{font-family:"Montserrat",sans-serif;font-size:clamp(1.8rem,3vw,3rem);line-height:1.04;letter-spacing:-.03em}
+.sd{color:var(--muted);line-height:1.8;max-width:68ch}
+
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.trust-card{padding:22px;border-radius:20px;background:linear-gradient(160deg,rgba(10,17,34,.98),rgba(8,13,26,.92));border:1px solid var(--line)}
+.trust-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px;background:rgba(30,200,255,.08);border:1px solid rgba(30,200,255,.15)}
+.trust-card h3{font-size:1.08rem;margin-bottom:7px}
+.trust-card p{color:var(--muted);line-height:1.7;font-size:.93rem}
+
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat-card{position:relative;min-height:320px;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.07);background:var(--card);box-shadow:var(--shadow)}
+.cat-card::after{content:"";position:absolute;inset:auto 0 0;height:60%;background:linear-gradient(0deg,rgba(4,6,16,.94) 0%,transparent 100%);z-index:1}
+.cat-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cat-body{position:absolute;inset:auto 0 0;z-index:2;padding:20px}
+.pill{display:inline-flex;padding:5px 11px;border-radius:999px;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px}
+.p-cyan{background:rgba(30,200,255,.1);color:var(--cyan);border:1px solid rgba(30,200,255,.18)}
+.p-pink{background:rgba(255,40,134,.1);color:#ff7db8;border:1px solid rgba(255,40,134,.16)}
+.p-yellow{background:rgba(255,208,43,.1);color:#ffe272;border:1px solid rgba(255,208,43,.16)}
+.p-green{background:rgba(125,217,74,.1);color:#a8ec7a;border:1px solid rgba(125,217,74,.16)}
+.cat-body h3{font-family:"Montserrat",sans-serif;font-size:1.3rem;margin-bottom:6px}
+.cat-body p{color:#ccdaf5;font-size:.91rem;line-height:1.6;margin-bottom:12px}
+.arrow-link{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:.9rem;color:var(--white);transition:gap .2s,color .2s}
+.arrow-link:hover{gap:10px;color:var(--cyan)}
+
+.catalog-shell{padding:22px;border-radius:28px;background:linear-gradient(160deg,rgba(8,13,28,.96),rgba(6,10,22,.92));border:1px solid var(--line);box-shadow:var(--shadow)}
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.f-btn{padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);color:#c8d8f2;font-weight:700;font-size:.88rem;transition:all .2s}
+.f-btn.on,.f-btn:hover{background:linear-gradient(90deg,rgba(30,200,255,.1),rgba(45,111,255,.08));border-color:rgba(30,200,255,.22);color:var(--cyan)}
+.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.prod-card{border-radius:20px;overflow:hidden;background:rgba(255,255,255,.025);border:1px solid var(--line);display:flex;flex-direction:column;transition:all .22s}
+.prod-card:hover{transform:translateY(-5px);border-color:rgba(30,200,255,.18);box-shadow:0 14px 40px rgba(0,0,0,.36)}
+.prod-media{aspect-ratio:4/3;overflow:hidden;background:var(--card2)}
+.prod-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.prod-card:hover .prod-media img{transform:scale(1.05)}
+.prod-body{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.prod-head{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.prod-head h3{font-size:1rem;line-height:1.35;font-family:"Montserrat",sans-serif}
+.ptag{white-space:nowrap;color:var(--cyan);font-weight:900;font-size:.85rem;background:rgba(30,200,255,.08);border:1px solid rgba(30,200,255,.16);padding:6px 10px;border-radius:10px;flex-shrink:0}
+.prod-body p{color:var(--muted);font-size:.88rem;line-height:1.65}
+.prod-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.prod-tags span{font-size:.72rem;font-weight:700;color:#c8d8f2;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);padding:5px 9px;border-radius:999px}
+.prod-actions{display:flex;gap:8px;margin-top:4px}
+.m-btn{flex:1;text-align:center;padding:11px 12px;border-radius:12px;font-weight:800;font-size:.88rem;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);color:var(--white);transition:all .2s}
+.m-btn:hover{border-color:rgba(30,200,255,.2);color:var(--cyan)}
+.m-btn.pr{background:linear-gradient(90deg,var(--cyan),var(--blue));color:#03111f;border:none;box-shadow:0 6px 18px rgba(30,200,255,.16)}
+.hidden{display:none!important}
+
+.show-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.show-card{border-radius:22px;overflow:hidden;background:rgba(255,255,255,.02);border:1px solid var(--line);box-shadow:var(--shadow)}
+.show-img{aspect-ratio:16/9;overflow:hidden;background:var(--card2)}
+.show-img img{width:100%;height:100%;object-fit:cover}
+.show-copy{padding:22px}
+.show-copy h3{font-family:"Montserrat",sans-serif;font-size:1.3rem;margin-bottom:8px}
+.show-copy p{color:var(--muted);line-height:1.75;margin-bottom:14px;font-size:.95rem}
+
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+.panel{padding:26px;border-radius:26px;background:linear-gradient(160deg,rgba(9,15,30,.96),rgba(6,11,22,.90));border:1px solid var(--line);box-shadow:var(--shadow)}
+.list-items{display:grid;gap:12px;margin-top:18px}
+.li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.05)}
+.li-icon{width:40px;height:40px;flex:0 0 40px;border-radius:13px;display:grid;place-items:center;font-weight:900;font-size:.9rem}
+.li-cyan{background:rgba(30,200,255,.1);color:var(--cyan);border:1px solid rgba(30,200,255,.18)}
+.li-green{background:rgba(125,217,74,.1);color:#a8ec7a;border:1px solid rgba(125,217,74,.18)}
+.li-yellow{background:rgba(255,208,43,.1);color:#ffe272;border:1px solid rgba(255,208,43,.18)}
+.li strong{display:block;margin-bottom:3px;font-size:.97rem}
+.li span{color:var(--muted);font-size:.9rem;line-height:1.65}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{text-align:center;padding:22px 16px;border-radius:18px;background:rgba(255,255,255,.025);border:1px solid var(--line)}
+.stat strong{display:block;font-family:"Montserrat",sans-serif;font-size:2.1rem;color:var(--cyan);margin-bottom:5px;font-weight:900}
+.stat span{color:var(--muted);font-size:.9rem;line-height:1.6}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.c-panel{padding:26px;border-radius:26px;background:linear-gradient(160deg,rgba(9,15,30,.96),rgba(6,11,22,.90));border:1px solid var(--line);box-shadow:var(--shadow)}
+.c-list{display:grid;gap:12px;margin-top:18px}
+.c-item{display:flex;gap:12px;align-items:flex-start;padding:13px 15px;border-radius:16px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.05);transition:border-color .2s}
+a.c-item:hover{border-color:rgba(30,200,255,.2)}
+.c-dot{width:40px;height:40px;flex:0 0 40px;border-radius:13px;display:grid;place-items:center;font-size:1.1rem;background:rgba(30,200,255,.1);border:1px solid rgba(30,200,255,.16)}
+.c-item strong{display:block;margin-bottom:3px;font-size:.95rem}
+.c-item span{color:var(--muted);font-size:.9rem}
+.cta-box{padding:26px;border-radius:24px;background:radial-gradient(ellipse at top right,rgba(255,40,134,.12),transparent 40%),radial-gradient(ellipse at bottom left,rgba(30,200,255,.12),transparent 40%),linear-gradient(145deg,rgba(7,13,28,.97),rgba(10,18,36,.93));border:1px solid rgba(255,255,255,.07);box-shadow:var(--shadow)}
+.cta-box h3{font-family:"Montserrat",sans-serif;font-size:1.7rem;margin-bottom:10px}
+.cta-box p{color:var(--muted);line-height:1.8;font-size:.97rem}
+.vis-box{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.07);margin-top:16px;min-height:300px;box-shadow:var(--shadow);background:var(--card2)}
+.vis-box img{width:100%;height:100%;object-fit:cover}
+
+footer{padding:32px 0 48px;margin-top:16px;border-top:1px solid rgba(255,255,255,.05)}
+.footer-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:start}
+.footer-brand p{color:var(--muted);line-height:1.8;max-width:58ch;margin-top:14px;font-size:.94rem}
+.f-links{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.f-box{padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.05)}
+.f-box h4{font-size:.97rem;margin-bottom:10px}
+.f-box a,.f-box span{display:block;color:var(--muted);line-height:1.9;font-size:.9rem;transition:color .2s}
+.f-box a:hover{color:var(--cyan)}
+.footer-bottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.05);color:var(--muted2);font-size:.88rem}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:90;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#22e07a,#0abf5e);box-shadow:0 12px 30px rgba(34,224,122,.3);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:28px;height:28px;fill:white}
+
+@media(max-width:1100px){
+  .hero-grid,.split,.contact-grid,.footer-grid{grid-template-columns:1fr}
+  .cat-grid,.prod-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-grid,.stats-grid{grid-template-columns:repeat(2,1fr)}
+  .show-grid{grid-template-columns:1fr}
+  .hero-visual{height:440px}
+  .hv-main{inset:20px 10px 0 50px}
+}
+@media(max-width:700px){
+  .nav{flex-direction:column;align-items:flex-start}
+  .nav-links{width:100%;justify-content:flex-start;gap:14px}
+  .hero{padding-top:32px}
+  .hero-chips,.trust-grid,.cat-grid,.prod-grid,.stats-grid,.f-links{grid-template-columns:1fr}
+  .hero-visual{height:360px}
+  .hv-main{inset:30px 0 0 20px}
+  .hv-tl{width:150px;height:120px}
+  .hv-br{width:160px;height:130px}
+  .hv-b1{left:8px;bottom:10px}.hv-b2{right:8px;top:8px}
+  .hero h1{font-size:2.2rem}
+  .tb-right{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="tb-left">
+      <div class="tb-chip">📞 +506 6117 4107</div>
+      <div class="tb-chip">✉️ aaronsalas0306@gmail.com</div>
+      <div class="tb-chip">📍 Costa Rica</div>
+    </div>
+    <div class="tb-right">
+      <span style="color:var(--cyan);font-weight:800">DISEÑAMOS</span>
+      <span style="color:var(--muted2)">•</span>
+      <span style="color:var(--yellow);font-weight:800">IMPRIMIMOS</span>
+      <span style="color:var(--muted2)">•</span>
+      <span style="color:var(--pink);font-weight:800">CREAMOS IMPACTO</span>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="logo">
+      <div class="logo-icon">
+        <!-- Coloca tu logo en: img/logo.jpg -->
+        <img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0000_cwgj8s.jpg" alt="FORMA COLOR S.A."/>
+      </div>
+      <div>
+        <div class="logo-name">FORMA <em>COLOR</em> S.A.</div>
+        <span class="logo-sub">Soluciones en diseño &amp; impresión</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="#categorias">Categorías</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#rotulacion">Rotulación</a>
+      <a href="#ecologico">Ecológico</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-cta" href="https://wa.me/50661174107?text=Hola%20FORMA%20COLOR%20S.A.%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">💬 Cotizar ahora</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- BANNER PRINCIPAL COMPLETO -->
+<div style="width:100%;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.06)">
+  <img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0008_zfcgdq.jpg" alt="FORMA COLOR S.A. — Plataforma de cotización en línea" style="width:100%;display:block;object-fit:cover"/>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">⚡ Diseño e Impresión Profesional — Costa Rica</div>
+      <h1>
+        <span>Impresión de</span>
+        <span class="c-cyan">alta calidad</span>
+        <span>para tu <span class="c-pink">marca</span></span>
+        <span>y <span class="c-yellow">empresa</span></span>
+      </h1>
+      <p class="hero-desc">
+        Papelería corporativa, gran y pequeño formato, rotulación corporativa y soluciones ecológicas.
+        Diseñamos, imprimimos y <strong>creamos impacto</strong> en cada proyecto.
+      </p>
+      <div class="hero-btns">
+        <a class="btn btn-primary" href="#catalogo">Ver catálogo completo</a>
+        <a class="btn btn-ghost" href="#contacto">Hablar con un asesor</a>
+      </div>
+      <div class="hero-chips">
+        <div class="h-chip"><strong>Creatividad que conecta</strong><span>Ideas que se convierten en grandes resultados visuales.</span></div>
+        <div class="h-chip"><strong>Tecnología de vanguardia</strong><span>Calidad y precisión en cada detalle impreso.</span></div>
+        <div class="h-chip"><strong>Entrega puntual</strong><span>Cumplimos tiempos y expectativas siempre.</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <!-- img/papeleria-corporativa.jpg = foto de papelería corporativa (57141.jpg) -->
+      <div class="hv-main"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0004_voejxi.jpg" alt="Papelería corporativa FORMA COLOR S.A."/></div>
+      <!-- img/tarjetas.jpg = foto de tarjetas/logo (57126.jpg) -->
+      <div class="hv-sm hv-tl"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0004_voejxi.jpg" alt="Tarjetas de presentación"/></div>
+      <!-- img/gran-formato.jpg = foto gran formato (57133.jpg) -->
+      <div class="hv-sm hv-br"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0006_ik0qis.jpg" alt="Gran formato"/></div>
+      <div class="hv-badge hv-b1">🖨️ <div>Gran &amp; pequeño formato<small>Vallas, banners, roll ups, flyers</small></div></div>
+      <div class="hv-badge hv-b2">🏢 <div>Rotulación corporativa<small>Letras corpóreas, fachadas, tótems</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section>
+  <div class="wrap">
+    <div class="trust-grid">
+      <article class="trust-card"><div class="trust-icon">🎯</div><h3>Diseñamos</h3><p>Ideas que se convierten en grandes resultados. Soluciones que impulsan tu marca y conectan con tus clientes.</p></article>
+      <article class="trust-card"><div class="trust-icon">🖨️</div><h3>Imprimimos</h3><p>Calidad y precisión en cada detalle. Materiales de primera, acabados profesionales y alta resolución.</p></article>
+      <article class="trust-card"><div class="trust-icon">⭐</div><h3>Calidad garantizada</h3><p>Materiales resistentes, tintas de larga duración. Para interiores y exteriores. Respaldamos nuestro trabajo.</p></article>
+      <article class="trust-card"><div class="trust-icon">🌿</div><h3>Compromiso sostenible</h3><p>Línea ecológica con materiales reciclados, tintas responsables y compromiso real con el planeta.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categorias">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="sk">Nuestras líneas</span><h2 class="st">Todo lo que tu marca necesita,<br>en un solo lugar</h2></div>
+      <p class="sd">Soluciones integrales con calidad garantizada y los mejores precios del mercado.</p>
+    </div>
+    <div class="cat-grid">
+      <article class="cat-card">
+        <!-- img/cat-papeleria.jpg = 57141.jpg -->
+        <img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0004_voejxi.jpg" alt="Papelería corporativa"/>
+        <div class="cat-body"><span class="pill p-cyan">Papelería</span><h3>Papelería corporativa</h3><p>Hojas membretadas, sobres, tarjetas, carpetas, libretas y bolígrafos con identidad de marca.</p><a href="#catalogo" class="arrow-link">Ver productos →</a></div>
+      </article>
+      <article class="cat-card">
+        <!-- img/cat-formato.jpg = 57133.jpg -->
+        <img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0006_ik0qis.jpg" alt="Gran y pequeño formato"/>
+        <div class="cat-body"><span class="pill p-pink">Impresión</span><h3>Gran y pequeño formato</h3><p>Vallas, roll ups, lonas, banners, flyers, catálogos, stickers y papelería publicitaria.</p><a href="#catalogo" class="arrow-link">Ver productos →</a></div>
+      </article>
+      <article class="cat-card">
+        <!-- img/cat-rotulacion.jpg = 57134.jpg -->
+        <img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0002_zfeqqp.jpg" alt="Rotulación corporativa"/>
+        <div class="cat-body"><span class="pill p-yellow">Rotulación</span><h3>Rotulación corporativa</h3><p>Letras corpóreas, fachadas, tótems, interiores, vehículos y señalización profesional.</p><a href="#rotulacion" class="arrow-link">Ver más →</a></div>
+      </article>
+      <article class="cat-card">
+        <!-- img/cat-eco.jpg = 57130.jpg -->
+        <img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0001_wtdj0q.jpg" alt="Papelería ecológica"/>
+        <div class="cat-body"><span class="pill p-green">Ecológico</span><h3>Papelería ecológica</h3><p>Papel reciclado, kraft, tintas vegetales y empaque sostenible. Cuida el planeta y tu imagen.</p><a href="#ecologico" class="arrow-link">Ver línea eco →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG -->
+<section id="catalogo">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="sk">Catálogo</span><h2 class="st">Productos listos para impulsar tu marca</h2></div>
+      <p class="sd">Explora por categoría y solicita cotización directa desde WhatsApp.</p>
+    </div>
+    <div class="catalog-shell">
+      <div class="filter-bar">
+        <button class="f-btn on" data-filter="all">Todos</button>
+        <button class="f-btn" data-filter="papeleria">Papelería corporativa</button>
+        <button class="f-btn" data-filter="formato">Gran formato</button>
+        <button class="f-btn" data-filter="rotulacion">Rotulación</button>
+        <button class="f-btn" data-filter="eco">Ecológico</button>
+        <button class="f-btn" data-filter="sublimacion">Sublimación</button>
+        <button class="f-btn" data-filter="bordados">Bordados</button>
+      </div>
+      <div class="prod-grid" id="prodGrid">
+
+        <article class="prod-card" data-cat="papeleria">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0004_voejxi.jpg" alt="Kit papelería corporativa"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Kit de papelería corporativa</h3><div class="ptag">A medida</div></div>
+            <p>Hojas membretadas, sobres, tarjetas, carpetas, libretas y bolígrafos personalizados.</p>
+            <div class="prod-tags"><span>Hojas membretadas</span><span>Sobres</span><span>Carpetas</span><span>Libretas</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20kit%20papeler%C3%ADa%20corporativa" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-cat="papeleria">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0004_voejxi.jpg" alt="Tarjetas de presentación"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Tarjetas de presentación</h3><div class="ptag">Corporativo</div></div>
+            <p>Papel de alta calidad con acabados mate, brillante o barniz UV. Diseño personalizado.</p>
+            <div class="prod-tags"><span>Acabado mate</span><span>Barniz UV</span><span>Personalizable</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20tarjetas%20de%20presentaci%C3%B3n" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-cat="formato">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0006_ik0qis.jpg" alt="Vallas publicitarias"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Vallas publicitarias</h3><div class="ptag">600×300 cm</div></div>
+            <p>Alta resolución, materiales resistentes y tintas de larga duración para interiores y exteriores.</p>
+            <div class="prod-tags"><span>Alta resolución</span><span>Exterior</span><span>Larga duración</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20vallas%20publicitarias" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-cat="formato">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0006_ik0qis.jpg" alt="Roll ups y banners"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Roll ups y X-banners</h3><div class="ptag">85×200 cm</div></div>
+            <p>Perfectos para eventos, ferias, tiendas y puntos de venta. Portátiles, de montaje rápido.</p>
+            <div class="prod-tags"><span>Portable</span><span>Eventos</span><span>Puntos de venta</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20roll%20ups%20y%20banners" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-cat="formato">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0006_ik0qis.jpg" alt="Flyers y folletos"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Flyers, folletos y catálogos</h3><div class="ptag">Pequeño formato</div></div>
+            <p>Acabados profesionales, variedad de papeles y texturas. Ideales para uso comercial.</p>
+            <div class="prod-tags"><span>Flyers</span><span>Folletos</span><span>Catálogos</span><span>Stickers</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20flyers%20y%20folletos" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-cat="rotulacion">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0002_zfeqqp.jpg" alt="Letras corpóreas y fachadas"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Letras corpóreas y fachadas</h3><div class="ptag">Premium</div></div>
+            <p>Acero inoxidable, acrílico y cajas de luz LED. Elegantes, resistentes y de larga duración.</p>
+            <div class="prod-tags"><span>Acero inox</span><span>Acrílico</span><span>LED</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20letras%20corp%C3%B3reas" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-cat="rotulacion">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0002_zfeqqp.jpg" alt="Rotulación de vehículos"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Rotulación de vehículos</h3><div class="ptag">Impacto</div></div>
+            <p>Vinil autoadhesivo y microperforado. Convierte tu flota en publicidad móvil de alto impacto.</p>
+            <div class="prod-tags"><span>Vinil</span><span>Flota empresarial</span><span>Móvil</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20rotulaci%C3%B3n%20de%20veh%C3%ADculos" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-cat="eco">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0001_wtdj0q.jpg" alt="Papelería ecológica"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Línea ecológica completa</h3><div class="ptag">Sostenible</div></div>
+            <p>Tarjetas, papelería, libretas, carpetas, etiquetas y sobres con materiales reciclados y certificados FSC.</p>
+            <div class="prod-tags"><span>Papel kraft</span><span>FSC</span><span>Tintas vegetales</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20papeler%C3%ADa%20ecol%C3%B3gica" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-cat="sublimacion">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0003_hh1hd1.jpg" alt="Sublimación personalizada"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Sublimación personalizada</h3><div class="ptag">Colores vibrantes</div></div>
+            <p>Camisetas, tazas, gorras y artículos promocionales. Colores vibrantes y alta durabilidad.</p>
+            <div class="prod-tags"><span>Camisetas</span><span>Tazas</span><span>Gorras</span><span>Promocionales</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20sublimaci%C3%B3n%20personalizada" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+        <article class="prod-card" data-cat="bordados">
+          <div class="prod-media"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0003_hh1hd1.jpg" alt="Bordados personalizados"/></div>
+          <div class="prod-body">
+            <div class="prod-head"><h3>Bordados personalizados</h3><div class="ptag">Uniformes</div></div>
+            <p>Bordados en gorras, polos y uniformes empresariales. Acabados profesionales y resistentes.</p>
+            <div class="prod-tags"><span>Gorras</span><span>Polos</span><span>Uniformes</span></div>
+            <div class="prod-actions"><a class="m-btn pr" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20bordados%20personalizados" target="_blank" rel="noopener">Cotizar</a><a class="m-btn" href="#contacto">Info</a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWCASE -->
+<section>
+  <div class="wrap">
+    <div class="sh"><div><span class="sk">Ejemplos reales</span><h2 class="st">Así se ve tu marca cuando se hace bien</h2></div></div>
+    <div class="show-grid">
+      <article class="show-card">
+        <!-- img/showcase-formato.jpg = 57133.jpg -->
+        <div class="show-img"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0006_ik0qis.jpg" alt="Gran formato publicidad exterior"/></div>
+        <div class="show-copy">
+          <h3>Gran formato que sí llama la atención</h3>
+          <p>Vallas, lonas, roll ups y piezas publicitarias con alta resolución y materiales resistentes. Tu marca visible en grande para interiores y exteriores.</p>
+          <a class="btn btn-ghost" href="https://wa.me/50661174107?text=Quiero%20cotizar%20gran%20formato" target="_blank" rel="noopener">Cotizar gran formato</a>
+        </div>
+      </article>
+      <article class="show-card">
+        <!-- img/showcase-papeleria.jpg = 57141.jpg -->
+        <div class="show-img"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0004_voejxi.jpg" alt="Papelería corporativa completa"/></div>
+        <div class="show-copy">
+          <h3>Papelería que transmite confianza</h3>
+          <p>Identidad de marca coherente en cada punto de contacto. Papelería que refuerza tu imagen, genera credibilidad y diferencia tu empresa.</p>
+          <a class="btn btn-ghost" href="https://wa.me/50661174107?text=Quiero%20cotizar%20papeler%C3%ADa%20corporativa" target="_blank" rel="noopener">Cotizar papelería</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ROTULACIÓN -->
+<section id="rotulacion">
+  <div class="wrap">
+    <div class="sh"><div><span class="sk">Rotulación</span><h2 class="st">Dale visibilidad a tu marca con rotulación profesional y duradera</h2></div><p class="sd">Soluciones visuales que fortalecen tu identidad y conectan con tus clientes.</p></div>
+    <div class="split">
+      <div class="panel">
+        <span class="sk">Materiales que utilizamos</span>
+        <div class="list-items">
+          <div class="li"><div class="li-icon li-cyan">🔩</div><div><strong>Acero inoxidable</strong><span>Elegante, resistente y de larga duración. Ideal para letras corpóreas y fachadas de alto impacto.</span></div></div>
+          <div class="li"><div class="li-icon li-cyan">🔷</div><div><strong>Acrílico</strong><span>Versátil y moderno, ideal para interiores. Acabado brillante o mate según la imagen de tu marca.</span></div></div>
+          <div class="li"><div class="li-icon li-cyan">📋</div><div><strong>Vinil autoadhesivo y microperforado</strong><span>Para superficies planas, curvas y vehículos. Visibilidad desde el interior y publicidad exterior.</span></div></div>
+          <div class="li"><div class="li-icon li-cyan">💡</div><div><strong>PVC espumado y cajas de luz LED</strong><span>Perfecto para letreros luminosos. Iluminación eficiente que realza tu marca día y noche.</span></div></div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20rotulaci%C3%B3n%20corporativa" target="_blank" rel="noopener">Cotizar rotulación</a>
+          <a class="btn btn-ghost" href="#contacto">Solicitar asesoría</a>
+        </div>
+      </div>
+      <!-- img/rotulacion-showcase.jpg = 57134.jpg -->
+      <div style="border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.07);box-shadow:var(--shadow)"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0002_zfeqqp.jpg" alt="Rotulación corporativa" style="width:100%;height:100%;object-fit:cover"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- ECOLÓGICO -->
+<section id="ecologico">
+  <div class="wrap split">
+    <div class="panel">
+      <span class="sk green">Línea sostenible</span>
+      <h2 class="st">Papelería ecológica con imagen premium</h2>
+      <p class="sd" style="margin-top:12px">Cuida el planeta y comunica los valores de tu marca de forma auténtica. Pequeñas decisiones, grandes cambios.</p>
+      <div class="list-items">
+        <div class="li"><div class="li-icon li-green">🌿</div><div><strong>Materiales reciclados y certificados FSC</strong><span>Papel reciclado 100%, papel kraft, bagazo de caña y algodón reciclado con textura premium.</span></div></div>
+        <div class="li"><div class="li-icon li-green">💧</div><div><strong>Tintas vegetales y ecológicas</strong><span>Tintas a base de agua o aceites naturales, libres de solventes tóxicos. Bajo impacto ambiental.</span></div></div>
+        <div class="li"><div class="li-icon li-green">♻️</div><div><strong>Imagen responsable que vende</strong><span>Empaque sostenible libre de plásticos. Haz que tu marca deje huella en el mundo, no en el planeta.</span></div></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/50661174107?text=Hola,%20quiero%20cotizar%20papeler%C3%ADa%20ecol%C3%B3gica" target="_blank" rel="noopener">Cotizar línea ecológica</a>
+        <a class="btn btn-ghost" href="#contacto">Más información</a>
+      </div>
+    </div>
+    <!-- img/ecologico-showcase.jpg = 57130.jpg -->
+    <div style="border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.07);box-shadow:var(--shadow)"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0001_wtdj0q.jpg" alt="Papelería ecológica" style="width:100%;height:100%;object-fit:cover"/></div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section>
+  <div class="wrap split">
+    <div class="panel">
+      <span class="sk">Nuestro proceso</span>
+      <h2 class="st">De la idea a la entrega en 5 pasos</h2>
+      <div class="list-items">
+        <div class="li"><div class="li-icon li-cyan">1</div><div><strong>Asesoría</strong><span>Entendemos tu idea, necesidades y objetivos comerciales para definir la mejor solución.</span></div></div>
+        <div class="li"><div class="li-icon li-cyan">2</div><div><strong>Diseño</strong><span>Creamos propuestas personalizadas alineadas con tu marca y objetivos visuales.</span></div></div>
+        <div class="li"><div class="li-icon li-cyan">3</div><div><strong>Producción</strong><span>Utilizamos tecnología y materiales de la más alta calidad disponible en el mercado.</span></div></div>
+        <div class="li"><div class="li-icon li-cyan">4</div><div><strong>Control de calidad</strong><span>Verificamos cada detalle para garantizar resultados perfectos en cada pedido.</span></div></div>
+        <div class="li"><div class="li-icon li-cyan">5</div><div><strong>Entrega</strong><span>Cumplimos tiempos y expectativas. Instalación profesional con acabados impecables.</span></div></div>
+      </div>
+    </div>
+    <div class="panel">
+      <span class="sk yellow">¿Por qué elegirnos?</span>
+      <h2 class="st">Calidad premium, precios que sí convienen</h2>
+      <div class="list-items" style="margin-top:16px">
+        <div class="li"><div class="li-icon li-yellow">✔</div><div><strong>Calidad garantizada</strong><span>Materiales y procesos de primera calidad en cada pedido, sin excepciones.</span></div></div>
+        <div class="li"><div class="li-icon li-yellow">💰</div><div><strong>Precios competitivos</strong><span>Los mejores precios del mercado. Cotiza hoy y compruébalo por ti mismo.</span></div></div>
+        <div class="li"><div class="li-icon li-yellow">👥</div><div><strong>Atención personalizada</strong><span>Asesoría directa en cada paso de tu proyecto con respuesta rápida.</span></div></div>
+        <div class="li"><div class="li-icon li-yellow">🌿</div><div><strong>Compromiso sostenible</strong><span>Cuidamos el planeta y tu imagen con opciones ecológicas certificadas.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section>
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat"><strong>5+</strong><span>Líneas de producto para impulsar tu marca y empresa</span></div>
+      <div class="stat"><strong>+12</strong><span>Tipos de productos con calidad y precio garantizado</span></div>
+      <div class="stat"><strong>24/7</strong><span>Presencia online para captar clientes en cualquier momento</span></div>
+      <div class="stat"><strong>1 clic</strong><span>Para cotizar directo por WhatsApp sin pasos innecesarios</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="wrap contact-grid">
+    <div class="c-panel">
+      <span class="sk">Contacto</span>
+      <h2 class="st">Hagamos realidad tu próximo proyecto</h2>
+      <p class="sd" style="margin-top:12px">Estamos listos para ayudarte a llevar tu marca al siguiente nivel. Contáctanos hoy.</p>
+      <div class="c-list">
+        <a class="c-item" href="tel:+50661174107"><div class="c-dot">📞</div><div><strong>Teléfono</strong><span>+506 6117 4107</span></div></a>
+        <a class="c-item" href="mailto:aaronsalas0306@gmail.com"><div class="c-dot">✉️</div><div><strong>Correo electrónico</strong><span>aaronsalas0306@gmail.com</span></div></a>
+        <div class="c-item"><div class="c-dot">📍</div><div><strong>Ubicación</strong><span>Costa Rica</span></div></div>
+        <a class="c-item" href="https://wa.me/50661174107?text=Hola%20FORMA%20COLOR%20S.A.%2C%20quiero%20cotizar" target="_blank" rel="noopener"><div class="c-dot">💬</div><div><strong>WhatsApp</strong><span>Atención rápida para cotizaciones y consultas</span></div></a>
+      </div>
+      <div class="cta-row" style="margin-top:20px">
+        <a class="btn btn-primary" href="https://wa.me/50661174107?text=Hola%20FORMA%20COLOR%20S.A.%2C%20quiero%20cotizar" target="_blank" rel="noopener">WhatsApp directo</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div>
+      <div class="cta-box">
+        <h3>¿Listo para cotizar?</h3>
+        <p>Cuéntanos tu proyecto y te enviamos una cotización profesional con los mejores precios del mercado.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://wa.me/50661174107?text=Hola,%20quiero%20solicitar%20una%20cotizaci%C3%B3n%20con%20FORMA%20COLOR%20S.A." target="_blank" rel="noopener">Solicitar cotización</a>
+          <a class="btn btn-ghost" href="mailto:aaronsalas0306@gmail.com">Enviar correo</a>
+        </div>
+      </div>
+      <!-- img/contacto.jpg = 57128.jpg (foto con datos de contacto) -->
+      <div class="vis-box"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0003_hh1hd1.jpg" alt="FORMA COLOR S.A. — Servicios y catálogo general"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- QR INSTAGRAM -->
+<section style="padding:40px 0">
+  <div class="wrap" style="text-align:center">
+    <span class="sk" style="display:block;text-align:center;margin-bottom:10px">Síguenos en Instagram</span>
+    <h2 class="st" style="text-align:center;margin-bottom:8px">@FORMA_COLOR_CR</h2>
+    <p style="color:var(--muted);margin-bottom:24px;line-height:1.7">Escaneá el código QR o búscanos en Instagram para ver nuestros trabajos, novedades y promociones.</p>
+    <div style="display:inline-block;padding:18px;background:white;border-radius:20px;box-shadow:0 16px 40px rgba(0,0,0,.3)">
+      <img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171346/IMG-20260518-WA0007_va8lta.jpg" alt="Código QR Instagram @FORMA_COLOR_CR" width="200" height="200" style="display:block;border-radius:8px"/>
+    </div>
+    <p style="margin-top:16px;color:var(--muted2);font-size:.9rem">Escaneá con la cámara de tu teléfono</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo">
+          <div class="logo-icon"><img src="https://res.cloudinary.com/dkr4asyss/image/upload/v1779171347/IMG-20260518-WA0000_cwgj8s.jpg" alt="Logo"/></div>
+          <div><div class="logo-name">FORMA <em>COLOR</em> S.A.</div><span class="logo-sub">Soluciones en diseño &amp; impresión</span></div>
+        </a>
+        <p>Diseñamos, imprimimos y creamos impacto en papelería corporativa, gran formato, rotulación y soluciones ecológicas para empresas en Costa Rica.</p>
+      </div>
+      <div class="f-links">
+        <div class="f-box">
+          <h4>Servicios</h4>
+          <a href="#catalogo">Papelería corporativa</a>
+          <a href="#catalogo">Gran y pequeño formato</a>
+          <a href="#rotulacion">Rotulación corporativa</a>
+          <a href="#ecologico">Papelería ecológica</a>
+          <a href="#catalogo">Sublimación y bordados</a>
+        </div>
+        <div class="f-box">
+          <h4>Contacto</h4>
+          <a href="tel:+50661174107">+506 6117 4107</a>
+          <a href="mailto:aaronsalas0306@gmail.com">aaronsalas0306@gmail.com</a>
+          <span>Costa Rica</span>
+          <a href="https://wa.me/50661174107" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FORMA COLOR S.A. Todos los derechos reservados.</span>
+      <span><span style="color:var(--cyan)">DISEÑAMOS</span> • <span style="color:var(--yellow)">IMPRIMIMOS</span> • <span style="color:var(--pink)">CREAMOS IMPACTO</span></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/50661174107?text=Hola%20FORMA%20COLOR%20S.A.%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+const btns = document.querySelectorAll('.f-btn');
+const cards = document.querySelectorAll('.prod-card');
+btns.forEach(b => {
+  b.addEventListener('click', () => {
+    btns.forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    const f = b.dataset.filter;
+    cards.forEach(c => {
+      c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f);
+    });
+  });
+});
+</script>
+</body>
+</html>
